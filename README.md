@@ -10,7 +10,7 @@ arguments and asks for no input: it just writes one line of ASCII prose to
 
 The line:
 
-> This dent is nine hours old and still setting. Move and you crack it.
+> I am not releasing you: your side of the mattress has not been patented yet.
 
 ## Run it
 
